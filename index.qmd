@@ -5,7 +5,7 @@ lang: pt-BR
 
 <!-- ================= HERO ================= -->
 
-::: {.hero}
+::: {.hero #top}
 ::: {.container}
 
 # Dr. Philipp Oliveira Kleer {.hero-title}
@@ -18,7 +18,9 @@ Ofereço consultoria e mentoria para estudantes, pesquisadores e instituições,
 
 ![](assets/me.png){width=200px}
 
-[Entre em contato](/#contato){.btn .btn-accent}
+[Entre em contato](/#contato){.btn .btn-accent} [Serviços](/#serviços){.btn .btn-accent} [Sobre mim](/#sobre-mim){.btn .btn-accent}
+
+[Experiência](/#experiência-e-publicações){.btn .btn-accent} [FAQ](/#faq){.btn .btn-accent} 
 
 :::
 :::
@@ -82,6 +84,9 @@ Cursos e workshops de estatística, métodos quantitativos, programação em R, 
 
 :::
 
+
+[{{< fa regular circle-up >}} Voltar ao início](#top){.back-to-top}
+
 ## Soluções para organizações {.section-title}
 
 Além do apoio à pesquisa acadêmica, ofereço consultoria para organizações que precisam transformar dados em análises e soluções operacionais.
@@ -110,6 +115,8 @@ Desenho de indicadores, análise quantitativa, monitoramento e avaliação de pr
 
 :::
 
+[{{< fa regular circle-up >}} Voltar ao início](#top){.back-to-top}
+
 <!-- ================= SOBRE ================= -->
 
 ## Sobre mim {.section-title}
@@ -120,7 +127,9 @@ Atuei como pesquisador de doutorado e pós-doutorado na Universidade de Giessen,
 
 Minha experiência inclui a avaliação de propostas submetidas a programas da Comissão Europeia, entre eles Erasmus+ Jean Monnet Modules e Citizens, Equality, Rights and Values (CERV), além de atividades de assessoramento científico. Sou autor e coautor de artigos em periódicos científicos, livros e capítulos, e apresentei trabalhos em conferências internacionais. Essa trajetória me permite conectar rigor metodológico, capacidade técnica e comunicação clara para apoiar pesquisas e decisões fundamentadas em evidências.
 
+[Entre em contato](/#contato){.btn .btn-accent} 
 
+[{{< fa regular circle-up >}} Voltar ao início](#top){.back-to-top}
 
 <!-- ================= EXPERIÊNCIA E PUBLICAÇÕES ================= -->
 
@@ -158,6 +167,8 @@ Minha experiência inclui a avaliação de propostas submetidas a programas da C
 
 **Mais detalhes em [Lattes {{< ai lattes >}}](https://busca-cv-lattes.cnpq.br/curriculo/3692373763536731) ou [ORCID {{< ai orcid >}}](https://orcid.org/0000-0003-1935-387X).**
  
+[{{< fa regular circle-up >}} Voltar ao início](#top){.back-to-top}
+
 <!-- ================= FAQ ================= -->
 
 ## FAQ {.section-title}
@@ -190,6 +201,7 @@ Não aceito trabalhos que envolvam processos nos quais eu atue como avaliador ou
 
 Não. A consultoria oferece orientação técnica e metodológica, mas não garante aprovação em processos seletivos, concessão de financiamento, publicação ou resultados específicos de pesquisa.
 
+[{{< fa regular circle-up >}} Voltar ao início](#top){.back-to-top}
 
 <!-- ================= ÉTICA E INDEPENDÊNCIA ================= -->
 
@@ -198,6 +210,8 @@ Não. A consultoria oferece orientação técnica e metodológica, mas não gara
 A consultoria é realizada de forma independente das atividades de avaliação de propostas. Antes de aceitar cada trabalho, verifico potenciais conflitos de interesse. Não presto assessoria a candidaturas relacionadas a processos nos quais atuo como avaliador, nem utilizo ou compartilho informações confidenciais obtidas nessas atividades.
 
 O apoio acadêmico tem caráter formativo e metodológico: não substitui a autoria do estudante ou pesquisador, nem envolve a produção de trabalhos para apresentação como se fossem de terceiros.
+
+[{{< fa regular circle-up >}} Voltar ao início](#top){.back-to-top}
 
 <!-- ================= CONTATO ================= -->
 
@@ -217,3 +231,5 @@ O apoio acadêmico tem caráter formativo e metodológico: não substitui a auto
 [Lattes](https://busca-cv-lattes.cnpq.br/curriculo/3692373763536731) {{< ai lattes >}}
 :::
 :::
+
+[{{< fa regular circle-up >}} Voltar ao início](#top){.back-to-top}
