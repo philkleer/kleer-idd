@@ -1,0 +1,36 @@
+project:
+  type: website
+
+website:
+  title: "Dr. Philipp Oliveira Kleer"
+  navbar:
+    background: light
+    sticky: true
+    left:
+      - href: /#inicio
+        text: Início
+      - href: /#serviços
+        text: Serviços
+      - href: /#sobre-mim
+        text: Sobre mim
+      - href: /#experiência-e-publicações
+        text: Experiência e publicações
+      - href: /#faq
+        text: FAQ
+      - href: /#ética-e-independência-profissional
+        text: Ética e independência profissional
+      - href: /#contato
+        text: Contato
+    right:
+      - text: PT
+        href: index.qmd
+      # - text: EN
+      #   href: index_en.qmd
+
+format:
+  html:
+    theme: [cosmo, custom.scss]
+    include-in-header: header.html
+    smooth-scroll: true
+    page-layout: full
+    toc: false

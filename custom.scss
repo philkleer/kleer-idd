@@ -1,0 +1,145 @@
+/*-- scss:defaults --*/
+
+/*-- scss:rules --*/
+/* fallback if variable not picked up */
+body {
+    font-family: "Exo 2", system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+    font-family: "Exo 2", sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+
+:root {
+    --accent: #0e7c86;
+    /* teal accent, adjust to taste */
+    --accent-dark: #0a5a62;
+}
+
+h3 {
+    margin: 0em !important;
+    padding: 0em !important;
+    scroll-margin-top: 0em !important;
+}
+
+/* ---- Smooth anchor offset under sticky navbar ---- */
+section {
+    scroll-margin-top: 5rem;
+    padding: 5rem 0;
+}
+
+/* ---- Hero ---- */
+.hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #0a5a62 0%, #0e7c86 55%, #12a5b0 100%);
+    color: #fff;
+    border-radius: 0;
+    padding: 3rem 3rem;
+
+    h1 {
+        font-size: 3rem;
+        font-weight: 800;
+    }
+
+    p.lead {
+        font-size: 1.35rem;
+        opacity: .92;
+    }
+
+    .btn-accent {
+        background: #fff;
+        color: var(--accent-dark);
+        border-radius: 999px;
+        padding: .75rem 2rem;
+        font-weight: 600;
+
+        &:hover {
+            transform: translateY(-2px);
+        }
+    }
+}
+
+/* ---- Cards ---- */
+.service-card {
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 1rem;
+    padding: 1.75rem;
+    height: 100%;
+    transition: box-shadow .25s ease, transform .25s ease;
+
+    &:hover {
+        box-shadow: 0 12px 30px rgba(0, 0, 0, .10);
+        transform: translateY(-4px);
+    }
+
+    .icon {
+        font-size: 1.75rem;
+        color: var(--accent);
+        margin-bottom: .75rem;
+    }
+}
+
+/* ---- Sticky translucent navbar ---- */
+.navbar {
+    backdrop-filter: blur(8px);
+    background-color: rgba(255, 255, 255, .82) !important;
+    border-bottom: 1px solid #eee;
+}
+
+/* ---- Section headings ---- */
+.section-title {
+    color: var(--accent-dark);
+    margin-bottom: 2.5rem;
+
+    &::after {
+        content: "";
+        display: block;
+        width: 3.5rem;
+        height: 3px;
+        background: var(--accent);
+        border-radius: 2px;
+        margin-top: .5rem;
+    }
+}
+
+section {
+    scroll-margin-top: 5rem;
+    padding: 1.5rem 0;
+}
+
+/* ---- Footer ---- */
+.footer {
+    font-size: .9rem;
+    color: #6c757d;
+    padding: 2.5rem 0;
+}
+
+/* ---- Links ---- */
+a:not(.btn) {
+    color: var(--accent);
+    text-decoration: none;
+
+    &:visited {
+        color: var(--accent);
+    }
+
+    &:hover,
+    &:focus-visible {
+        color: var(--accent-dark);
+        text-decoration: none;
+    }
+}
+
+/* ---- Hide automatic Quarto title block ---- */
+#title-block-header {
+    display: none;
+}

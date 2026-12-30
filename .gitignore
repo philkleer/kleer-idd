@@ -1,0 +1,89 @@
+############################
+# OS / Editor
+############################
+.DS_Store
+Thumbs.db
+.secrets/
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+############################
+# Python
+############################
+__pycache__/
+*.py[cod]
+*py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+############################
+# R
+############################
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+
+# R packages
+.Rcheck/
+
+############################
+# Data / Outputs
+############################
+*.csv
+*.tsv
+*.rds
+*.RData
+*.sqlite
+*.db
+
+############################
+# Quarto documents
+############################
+**/.quarto
+docs/.vdoc.*.r
+docs/**/*.html
+docs/lib/
+docs/*_files/
+docs/*_cache/
+_extensions/
+docs/_extensions/
+
+############################
+# Logs / Temp
+############################
+*.log
+*.tmp
+.env
+############################
+# Posit Assistant
+############################
+.posit/
+/.quarto/
+_site/
+**/*.quarto_ipynb

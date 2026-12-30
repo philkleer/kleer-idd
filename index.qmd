@@ -1,0 +1,233 @@
+---
+title: "Dr. Philipp Oliveira Kleer"
+lang: pt-BR
+---
+
+<!-- ================= HERO ================= -->
+
+::: {.hero}
+::: {.container}
+
+# Dr. Philipp Oliveira Kleer {.hero-title}
+
+::: {.columns}
+
+::: {.column width="70%"}
+**Pesquisa Acadêmica, Métodos Quantitativos e Projetos Internacionais**
+
+Doutor em Ciências Sociais e cientista de dados, com mais de uma década de experiência em pesquisa quantitativa, metodologia científica e análise de dados. Ofereço consultoria e mentoria para estudantes, pesquisadores e instituições, apoiando a estruturação de propostas acadêmicas, candidaturas a programas de financiamento e o desenvolvimento de estratégias de pesquisa e análise quantitativa.
+
+Minha trajetória combina pesquisa acadêmica internacional, experiência como professor universitário e atuação profissional em ciência de dados. Também atuei como avaliador de propostas submetidas a programas da Comissão Europeia. Com formação e experiência acadêmica na Alemanha, também ofereço apoio específico a pesquisadores e estudantes brasileiros interessados em oportunidades acadêmicas em instituições alemãs.
+
+[Entre em contato](/#contato){.btn .btn-accent}
+
+:::
+
+::: {.column width="30%"}
+
+
+![](assets/me.png)
+
+:::
+
+:::
+
+
+:::
+:::
+
+<!-- ================= SERVIÇOS ================= -->
+
+## Serviços {.section-title}
+
+::: {layout-nrow="2"}
+
+::: {.service-card data-aos="fade-up" data-aos-delay="100"}
+::: {.icon}
+{{< fa graduation-cap >}}
+:::
+
+### Mentoria para projetos e propostas de pesquisa
+
+Apoio transversal à elaboração e ao aprimoramento de propostas acadêmicas, independentemente da área de conhecimento. Ajudo estudantes e pesquisadores a estruturar argumentos, formular objetivos claros, alinhar perguntas de pesquisa e metodologias e desenvolver propostas coerentes, consistentes e bem fundamentadas. O trabalho concentra-se na estruturação e na qualidade da proposta, sem substituir a orientação científica especializada na área.
+:::
+
+::: {.service-card data-aos="fade-up" data-aos-delay="150"}
+::: {.icon}
+{{< fa clipboard-check >}}
+:::
+
+### Revisão metodológica e estatística
+
+Revisão crítica de projetos, dissertações, teses e artigos científicos, com foco em desenho de pesquisa, operacionalização de conceitos, amostragem, seleção de métodos estatísticos e interpretação de resultados.
+:::
+
+
+::: {.service-card data-aos="fade-up" data-aos-delay="200"}
+::: {.icon}
+{{< fa building-columns >}}
+:::
+### Candidaturas e projetos acadêmicos na Alemanha
+
+Apoio a estudantes e pesquisadores brasileiros interessados em oportunidades acadêmicas na Alemanha. Ofereço orientação na estruturação de projetos de pesquisa, cartas de motivação, planos de estudo e documentação acadêmica, considerando as características do ambiente universitário alemão e as exigências específicas de cada programa ou instituição (como DAAD).
+
+:::
+
+::: {.service-card data-aos="fade-up" data-aos-delay="200"}
+::: {.icon}
+{{< fa chart-line >}}
+:::
+
+### Análise de dados e métodos quantitativos
+
+Consultoria em estatística, modelagem bayesiana, inferência causal e análise de pesquisas. Apoio à elaboração de planos de análise, análise de dados, interpretação de resultados e utilização de R e Python.
+:::
+
+::: {.service-card data-aos="fade-up" data-aos-delay="250"}
+::: {.icon}
+{{< fa chalkboard-user >}}
+:::
+
+### Treinamento e ensino
+
+Cursos e workshops de estatística, métodos quantitativos, programação em R, visualização de dados e metodologia de pesquisa para estudantes, pesquisadores e instituições.
+:::
+
+:::
+
+## Soluções para organizações {.section-title}
+
+Além do apoio à pesquisa acadêmica, ofereço consultoria para organizações que precisam transformar dados em análises e soluções operacionais.
+
+::: {layout-nrow="1"}
+
+::: {.service-card data-aos="fade-up"}
+::: {.icon}
+{{< fa database >}}
+:::
+
+### Ciência de dados e soluções analíticas
+
+Desenvolvimento de sistemas de aprendizado de máquina em produção, pipelines de dados, análises geoespaciais, dashboards e aplicações analíticas.
+:::
+
+::: {.service-card data-aos="fade-up" data-aos-delay="100"}
+::: {.icon}
+{{< fa scale-balanced >}}
+:::
+
+### Avaliação de políticas, programas e projetos
+
+Desenho de indicadores, análise quantitativa, monitoramento e avaliação de programas e projetos, com foco na produção de evidências para apoiar decisões.
+:::
+
+:::
+
+<!-- ================= SOBRE ================= -->
+
+## Sobre mim {.section-title}
+
+Sou cientista de dados e cientista social, com doutorado em Ciências Sociais pela Universidade Justus-Liebig de Giessen, na Alemanha. Há mais de uma década trabalho com pesquisa quantitativa, análise de dados e produção de evidências. Minha atuação combina rigor metodológico — incluindo modelagem estatística, inferência bayesiana e inferência causal — com experiência prática no desenvolvimento de soluções analíticas e sistemas de aprendizado de máquina.
+
+Atuei como pesquisador de doutorado e pós-doutorado na Universidade de Giessen, onde conduzi pesquisas em equipes internacionais e lecionei estatística, métodos quantitativos e análise de dados com R. Também participei de projetos internacionais de pesquisa financiados pela União Europeia. Na área de ciência de dados aplicada, trabalhei no NIC.br com sistemas de aprendizado de máquina em produção e engenharia de dados em larga escala. Atualmente, na Involves, desenvolvo soluções analíticas e indicadores a partir de dados operacionais e geoespaciais.
+
+Minha experiência inclui a avaliação de propostas submetidas a programas da Comissão Europeia, entre eles Erasmus+ Jean Monnet Modules e Citizens, Equality, Rights and Values (CERV), além de atividades de assessoramento científico. Sou autor e coautor de artigos em periódicos científicos, livros e capítulos, e apresentei trabalhos em conferências internacionais. Essa trajetória me permite conectar rigor metodológico, capacidade técnica e comunicação clara para apoiar pesquisas e decisões fundamentadas em evidências.
+
+
+<!-- ================= EXPERIÊNCIA E PUBLICAÇÕES ================= -->
+
+## Experiência e publicações {.section-title}
+
+
+[Lattes {{< ai lattes >}}](https://busca-cv-lattes.cnpq.br/curriculo/3692373763536731) · [ORCID {{< ai orcid >}}](https://orcid.org/0000-0003-1935-387X)
+
+
+::: {.columns}
+
+::: {.column}
+
+### Experiência selecionada
+
+- **Pesquisa quantitativa e ciências sociais** — Pesquisas sobre desigualdades sociais, atitudes e comportamento político, com aplicação de modelagem estatística, métodos bayesianos e análise de dados de pesquisas.
+- **Ensino de métodos quantitativos** — Planejamento e oferta de disciplinas e materiais didáticos de estatística, análise de dados e programação em R na Universidade de Giessen.
+- **Ciência de dados aplicada** — Desenvolvimento de sistemas de classificação em produção, pipelines de dados geoespaciais e aplicações analíticas para monitoramento e análise de conectividade.
+- **Avaliação de propostas de financiamento** — Atuação como parecerista em programas da Comissão Europeia, incluindo Erasmus+ Jean Monnet Modules e CERV.
+
+
+:::
+
+::: {.column}
+
+
+### Publicações selecionadas
+
+- Kleer, P. et al. (2025). [*Voices in the margins: Exploring the link between discrimination and adolescents' political involvement*](https://doi.org/10.17645/pag.9309). *Politics and Governance*.
+- García-Albacete, G. et al., com Kleer, P. (2025). [*Beyond Gender: Exploring the intersectional dynamics in political interest among youth*](https://doi.org/10.17645/pag.9286). *Politics and Governance*.
+- Kleer, P. & Abendschön, S. (2025). [*Zwischen TikTok und ARD? Politisches Informationsverhalten und Medienvertrauen von jungen Bürger:innen*](https://doi.org/10.1007/s41358-025-00418-9). *Zeitschrift für Politikwissenschaft*.
+- Hunklinger, M. & Kleer, P. (2024). [*Why do LGB vote left? Insight into left-wing voting of lesbian, gay and bisexual citizens in Austria*](https://doi.org/10.1016/j.electstud.2023.102727). *Electoral Studies*.
+
+
+:::
+
+:::
+
+ 
+<!-- ================= FAQ ================= -->
+
+## FAQ {.section-title}
+
+### Que tipo de apoio posso contratar?
+
+O trabalho pode incluir uma consulta pontual, mentoria ao longo do desenvolvimento de um projeto, revisão metodológica de um documento, elaboração de um plano de análise ou análise quantitativa de dados. O escopo é definido de acordo com a necessidade e a etapa da pesquisa.
+
+### Você escreve projetos, dissertações, teses ou artigos em nome dos estudantes?
+
+Não. O serviço é voltado à mentoria, à revisão crítica e ao apoio metodológico. A autoria, as decisões de pesquisa e a redação final permanecem sob responsabilidade do estudante ou pesquisador. O objetivo é fortalecer a capacidade de desenvolver e conduzir a própria pesquisa.
+
+### Você atende pesquisas de qualquer área?
+
+Minha formação e experiência estão especialmente ligadas às ciências sociais, à ciência política, à sociologia e à pesquisa quantitativa. Também posso avaliar demandas de outras áreas quando a pergunta de pesquisa e os métodos necessários forem compatíveis com minha experiência.
+
+### Como funciona o primeiro contato?
+
+Envie uma breve descrição do projeto, da etapa em que você está e do tipo de apoio de que precisa. A partir dessas informações, podemos definir o escopo, os materiais necessários, o formato do trabalho, os prazos e os honorários antes de iniciar.
+
+### O atendimento pode ser realizado em outros idiomas?
+
+Sim. Posso trabalhar em português, inglês e alemão. O formato e a disponibilidade são combinados conforme a demanda.
+
+### Você pode revisar uma proposta destinada a um programa em que atua como avaliador?
+
+Não aceito trabalhos que envolvam processos nos quais eu atue como avaliador ou que apresentem conflito de interesses. Também não utilizo nem compartilho informações confidenciais obtidas em atividades de avaliação. A consultoria é independente dessas atividades.
+
+### Você garante aprovação de projetos ou resultados acadêmicos?
+
+Não. A consultoria oferece orientação técnica e metodológica, mas não garante aprovação em processos seletivos, concessão de financiamento, publicação ou resultados específicos de pesquisa.
+
+
+<!-- ================= ÉTICA E INDEPENDÊNCIA ================= -->
+
+## Ética e independência profissional {.section-title}
+
+A consultoria é realizada de forma independente das atividades de avaliação de propostas. Antes de aceitar cada trabalho, verifico potenciais conflitos de interesse. Não presto assessoria a candidaturas relacionadas a processos nos quais atuo como avaliador, nem utilizo ou compartilho informações confidenciais obtidas nessas atividades.
+
+O apoio acadêmico tem caráter formativo e metodológico: não substitui a autoria do estudante ou pesquisador, nem envolve a produção de trabalhos para apresentação como se fossem de terceiros.
+
+<!-- ================= CONTATO ================= -->
+
+## Contato {.section-title}
+
+::: {.row}
+::: {.col-md-6}
+**E-mail:** [kleer-idd@proton.me](mailto:kleer-idd@proton.me)
+
+**Empresa:** Benedikt Philipp Kleer Inteligência de Dados LTDA · CNPJ: 66.730.780/0001-33
+:::
+
+::: {.col-md-6}
+[LinkedIn](https://linkedin.com/in/kleer) {{< fa brands linkedin >}} ·
+[GitHub](https://github.com/philkleer) {{< fa brands github >}} ·
+[ORCID](https://orcid.org/0000-0003-1935-387X) {{< ai orcid >}} ·
+[Lattes](https://busca-cv-lattes.cnpq.br/curriculo/3692373763536731) {{< ai lattes >}}
+:::
+:::
