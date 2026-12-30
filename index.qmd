@@ -10,28 +10,15 @@ lang: pt-BR
 
 # Dr. Philipp Oliveira Kleer {.hero-title}
 
-::: {.columns}
-
-::: {.column width="70%"}
 **Pesquisa Acadêmica, Métodos Quantitativos e Projetos Internacionais**
 
-Doutor em Ciências Sociais, com formação acadêmica integralmente realizada na Alemanha e na Áustria, e cientista de dados, com mais de uma década de experiência em pesquisa quantitativa, metodologia científica e análise de dados. Ofereço consultoria e mentoria para estudantes, pesquisadores e instituições, apoiando a estruturação de propostas acadêmicas, candidaturas a programas de financiamento e o desenvolvimento de estratégias de pesquisa e análise quantitativa.
+Doutor em Ciências Sociais, com formação acadêmica integralmente realizada na Alemanha e na Áustria, e cientista de dados, com mais de uma década de experiência em pesquisa quantitativa, metodologia científica e análise de dados. 
 
-Minha trajetória combina pesquisa acadêmica internacional, experiência como professor universitário e atuação profissional em ciência de dados. Também atuei como avaliador de propostas submetidas a programas da Comissão Europeia. Com vivência direta no ambiente acadêmico alemão e austríaco, ofereço apoio específico a estudantes e pesquisadores brasileiros interessados em oportunidades de estudo, pesquisa e desenvolvimento acadêmico nesses países.
+Ofereço consultoria e mentoria para estudantes, pesquisadores e instituições, apoiando a estruturação de propostas acadêmicas, candidaturas a programas de financiamento e o desenvolvimento de estratégias de pesquisa e análise quantitativa.
+
+![](assets/me.png){width=200px}
 
 [Entre em contato](/#contato){.btn .btn-accent}
-
-:::
-
-::: {.column width="30%"}
-
-
-![](assets/me.png)
-
-:::
-
-:::
-
 
 :::
 :::
@@ -132,6 +119,7 @@ Sou cientista de dados e cientista social, com doutorado em Ciências Sociais pe
 Atuei como pesquisador de doutorado e pós-doutorado na Universidade de Giessen, onde conduzi pesquisas em equipes internacionais e lecionei estatística, métodos quantitativos e análise de dados com R. Também participei de projetos internacionais de pesquisa financiados pela União Europeia. Na área de ciência de dados aplicada, trabalhei no NIC.br com sistemas de aprendizado de máquina em produção e engenharia de dados em larga escala. Atualmente, na Involves, desenvolvo soluções analíticas e indicadores a partir de dados operacionais e geoespaciais.
 
 Minha experiência inclui a avaliação de propostas submetidas a programas da Comissão Europeia, entre eles Erasmus+ Jean Monnet Modules e Citizens, Equality, Rights and Values (CERV), além de atividades de assessoramento científico. Sou autor e coautor de artigos em periódicos científicos, livros e capítulos, e apresentei trabalhos em conferências internacionais. Essa trajetória me permite conectar rigor metodológico, capacidade técnica e comunicação clara para apoiar pesquisas e decisões fundamentadas em evidências.
+
 
 
 <!-- ================= EXPERIÊNCIA E PUBLICAÇÕES ================= -->
