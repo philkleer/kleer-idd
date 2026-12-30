@@ -219,7 +219,10 @@ O apoio acadêmico tem caráter formativo e metodológico: não substitui a auto
 
 ::: {.row}
 ::: {.col-md-6}
-**E-mail:** [kleer-idd@proton.me](mailto:kleer-idd@proton.me)
+
+**{{< fa brands whatsapp >}} Whatsapp:** [\@dr_phil_kleer](https://wa.me/message/JK3S6F6HNG2KH1)
+
+**{{< fa envelope >}} E-mail:** [kleer-idd@proton.me](mailto:kleer-idd@proton.me)
 
 **Empresa:** Benedikt Philipp Kleer Inteligência de Dados LTDA · CNPJ: 66.730.780/0001-33
 :::
